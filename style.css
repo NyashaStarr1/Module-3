@@ -1,0 +1,27 @@
+body{background: rgba(244,240,230,1.00); font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif"; color: black; padding: 20px }
+h1{color: black; text-align: center; font-size: 62px}
+h2{color: navy; text-align: center; font-size: 20px}
+h3{color: black; text-align: left}
+h4{color: white; text-align: center; background-color: #12343B; padding: 15px}
+p{color: black;}
+img{ width: 400px; height: auto; margin: 10px; display: block; margin-left: auto;margin-right: auto}
+.container{width: 100%; max-width: inherit; margin: auto; overflow: auto}
+.sidebar{float: left; width: 30%; border: 2px #2E2E2E; padding: 20px;margin: 10px; background-color: white}
+.main-content{float: left; width: 60%; border: 2px solid navy; padding: 20px; margin: 10px; background-color: #f9f9f9}
+.clear{clear: both}
+.info-box{border: 3px solid red; padding: 25px 50px 75px 100px; margin: 20px 0; width: 100%; background-color: #ffe6e6}
+.highlight-box{border: 2px dashed blue; padding: 25px 50px; margin: 15px 0; width: 90%; background-color: #e6f3ff}
+.feature-box{border: 4px double green; padding: 20px; margin: 10px 0; width: 95%; background-color: #e6ffe6}
+.color-hex{background-color: #3498db; color: white; padding: 10px; margin: 5px 0}
+.color-rgb{background-color: rgb(231, 76, 60); color: white; padding: 10px; margin: 5px 0}
+.color-rgba{background-color: rgba(46, 204, 113, 0.5); color: black; padding: 10px; margin: 5px 0}
+.color-name{background-color: navy; color: white; padding: 10px; margin: 5px 0}
+.hidden-space{visibility: hidden}
+.hidden-complete{display: none}
+.show-block{display: block; background-color: #f0f0f0; padding: 10px; margin: 5px 0}
+.show-inline{display: inline; background-color: #ffff99; padding: 5px}
+.show-inline-block{display: inline-block; background-color: #99ccff; padding: 10px; margin: 5px}
+.sidebar > p{color: darkblue; font-weight: bold}
+.container > h3{color: purple; border-bottom: 2px solid purple; padding-bottom: 10px}
+.main-content p{line-height: 1.6; padding-top: 5px}
+footer{text-align: center; margin-top: 20px; background-color: #333; padding: 20px; color: white; clear: both}
